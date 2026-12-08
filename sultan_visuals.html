@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sultan Visuals — мир Minecraft</title>
+<style>
+:root{--bg:#120807;--panel:#24110e;--panel2:#351912;--blue:#c52b24;--cyan:#f2bd55;--text:#fff7e8;--muted:#c9aa91;--line:rgba(235,177,91,.19)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#5a1712 0,transparent 36%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(18,8,7,.88);backdrop-filter:blur(16px);z-index:5}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;font-size:21px;letter-spacing:-.7px}.cube{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#ffd779,#a51e18);display:grid;place-items:center;box-shadow:0 6px 25px #e6a43b55;font-size:19px}
+nav{display:flex;gap:28px;color:#bdcbe0;font-size:14px}nav a:hover{color:white}.navbtn,.primary{background:linear-gradient(100deg,#a91818,#e1a43b);color:white;padding:12px 19px;border-radius:11px;font-weight:750;box-shadow:0 8px 26px #d38b2d35}
+.hero{padding:90px 0 72px;display:grid;grid-template-columns:1.04fr .96fr;gap:45px;align-items:center;min-height:570px}
+.tag{display:inline-flex;align-items:center;gap:8px;color:#ffd47c;background:#4a1b15;border:1px solid #b77a2d66;border-radius:30px;padding:8px 13px;font-size:12px;font-weight:800;letter-spacing:.7px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-3px;margin:22px 0 20px}h1 span{background:linear-gradient(90deg,#fff0b0,#d99532);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;line-height:1.7;color:var(--muted);max-width:530px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0 24px}.secondary{border:1px solid #9d663c88;padding:12px 19px;border-radius:11px;font-weight:700;color:#dce9ff}.meta{color:#7f93b0;font-size:12px}
+.preview{position:relative;min-height:390px;border:1px solid #b77a2d66;border-radius:24px;background:linear-gradient(145deg,#4a1b15,#1b0c0a 65%);padding:22px;overflow:hidden;box-shadow:0 25px 80px #0008}
+.preview:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#d33a2455;filter:blur(65px);right:0;top:25px}
+.game-scene{position:relative;height:220px;border-radius:16px;overflow:hidden;background:linear-gradient(#5b2119 0 55%,#4a3022 55% 100%);border:1px solid #d5a35a44}
+.sun{position:absolute;right:15%;top:16%;width:48px;height:48px;background:#ffd77b;box-shadow:0 0 45px #ffbd50;border-radius:4px}
+.mountain{position:absolute;bottom:32%;width:0;height:0;border-left:105px solid transparent;border-right:105px solid transparent;border-bottom:130px solid #63301f}.m2{left:35%;border-bottom-color:#854020;transform:scale(1.2)}
+.ground{position:absolute;bottom:0;height:33%;width:100%;background:repeating-linear-gradient(90deg,#3b8054 0 35px,#34734d 35px 70px);border-top:12px solid #4d9b5b}
+.block{position:absolute;bottom:27%;left:47%;width:58px;height:58px;background:linear-gradient(135deg,#d9b47a 0 45%,#8d633d 46%);border:5px solid #61472f;box-shadow:9px 9px 0 #0003}
+.float-card{position:absolute;right:16px;bottom:16px;background:#0a1424dd;border:1px solid #5b8bc477;border-radius:12px;padding:12px 15px;font-size:12px;backdrop-filter:blur(10px)}
+.float-card b{display:block;font-size:16px;margin-bottom:3px}.preview-bottom{position:relative;display:flex;justify-content:space-between;align-items:center;margin-top:18px;color:#c5d7ee;font-size:13px}.online{color:#74e6ae}.online:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#5ce5a1;margin-right:7px}
+.section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.eyebrow{color:#f3c35f;text-transform:uppercase;font-size:12px;font-weight:850;letter-spacing:1.5px}.section h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(150deg,#351914,#1b0c0a);border:1px solid var(--line);border-radius:17px;padding:23px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#e4a34477}.ico{width:45px;height:45px;display:grid;place-items:center;background:#64251b;border-radius:13px;font-size:22px;margin-bottom:18px}.card h3{margin:0 0 9px;font-size:18px}.card p{margin:0;color:var(--muted);line-height:1.65;font-size:14px}
+.mods{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.mod{overflow:hidden;padding:0}.mod-art{height:150px;display:grid;place-items:center;font-size:54px;background:radial-gradient(circle at 50% 80%,#b86a2b,#65251b 65%,#1b0c0a)}.mod-content{padding:20px}.mod-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:11px;color:#ffdc8c;background:#542016;padding:6px 9px;border-radius:20px}.rating{font-size:12px;color:#ffd36f}.mod-content p{margin:10px 0 16px}.mod-link{font-size:13px;color:#f2bd55;font-weight:800}
+.banner{border:1px solid #d3943c66;border-radius:22px;padding:35px;background:linear-gradient(110deg,#72251b,#3a1711 65%,#24110e);display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{font-size:30px;margin:0 0 8px}.banner p{color:#e1c4a0;margin:0;line-height:1.6}
+.faq{max-width:800px;margin:auto}.faq details{background:#24110e;border:1px solid var(--line);border-radius:13px;padding:18px 20px;margin:10px 0}.faq summary{font-weight:750;cursor:pointer}.faq details p{color:var(--muted);line-height:1.65;margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:30px 0;color:#b99b7c;font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:65px}.preview{min-height:350px}.grid,.mods{grid-template-columns:1fr 1fr}.banner{align-items:flex-start;flex-direction:column}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1160px)}.hero{padding:52px 0}.grid,.mods{grid-template-columns:1fr}.section{padding:55px 0}h1{letter-spacing:-2px}.preview{padding:14px}.banner{padding:25px}}
+
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{position:relative;background:linear-gradient(155deg,#351914,#1b0c0a);border:1px solid #b77a2d66;border-radius:19px;padding:27px;overflow:hidden}
+.plan.featured{border-color:#f2bd55;box-shadow:0 12px 42px #d3943c22;transform:translateY(-7px)}
+.plan h3{font-size:23px;margin:4px 0 8px}.plan-desc{color:var(--muted);font-size:14px;min-height:40px}
+.discount{display:inline-block;background:linear-gradient(100deg,#a91818,#e1a43b);color:white;font-size:11px;font-weight:900;padding:6px 10px;border-radius:20px;letter-spacing:.4px}
+.old-price{color:#b99b7c;text-decoration:line-through;font-size:16px;margin-top:22px}
+.new-price{font-size:37px;font-weight:900;letter-spacing:-1.5px;color:#ffdc8c;margin:2px 0}
+.period{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}
+.plan-note{color:var(--muted);font-size:12px;line-height:1.55;margin:15px 0 20px}
+.plan-action{display:block;text-align:center;padding:12px;border-radius:11px;background:linear-gradient(100deg,#a91818,#e1a43b);font-weight:800;color:white}
+@media(max-width:800px){.plans{grid-template-columns:1fr}.plan.featured{transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="logo" href="#"><span class="cube">▦</span>SULTAN VISUALS</a><nav><a href="#features">Возможности</a><a href="#mods">Популярное</a><a href="#plans">Подписки</a><a href="#about">О проекте</a><a href="#faq">FAQ</a></nav><a class="navbtn" href="#mods">Смотреть моды</a></div></header>
+<main>
+<section class="wrap hero">
+<div><div class="tag">✦ ТВОЙ МИР MINECRAFT</div><h1>Прокачай свой<br><span>Minecraft</span></h1><p class="lead">Открывай новые моды, собирай уникальные сборки и создавай собственный игровой мир. Всё самое интересное для Minecraft — в одном месте.</p><div class="actions"><a class="primary" href="#mods">Исследовать моды&nbsp; →</a><a class="secondary" href="#features">Что внутри</a></div><div class="meta">Для Java Edition · Моды, ресурспаки и сборки</div></div>
+<div class="preview"><div class="game-scene"><div class="sun"></div><div class="mountain"></div><div class="mountain m2"></div><div class="ground"></div><div class="block"></div><div class="float-card"><b>Новый мир открыт</b><span>Готов к приключениям</span></div></div><div class="preview-bottom"><span>SULTAN VISUALS / WORLD 01</span><span class="online">Сайт работает</span></div></div>
+</section>
+<section class="section" id="features"><div class="wrap"><div class="section-head"><div class="eyebrow">Всё в одном месте</div><h2>Больше возможностей для игры</h2><p>Подбери контент под свой стиль — от улучшения графики до новых измерений и приключений.</p></div><div class="grid">
+<article class="card"><div class="ico">🧩</div><h3>Моды Minecraft</h3><p>Новые механики, предметы, биомы и приключения, которые меняют привычную игру.</p></article>
+<article class="card"><div class="ico">🎨</div><h3>Ресурспаки</h3><p>Обнови текстуры, интерфейс и атмосферу мира с помощью визуальных наборов.</p></article>
+<article class="card"><div class="ico">⚙️</div><h3>Готовые сборки</h3><p>Подборки контента, которые помогают быстро начать игру в новом стиле.</p></article>
+</div></div></section>
+<section class="section" id="mods" style="padding-top:25px"><div class="wrap"><div class="section-head"><div class="eyebrow">Выбор сообщества</div><h2>Популярное этой недели</h2><p>Демонстрационные карточки — позже заменим их на нужные тебе моды и реальные ссылки.</p></div><div class="mods">
+<article class="card mod"><div class="mod-art">🌌</div><div class="mod-content"><div class="mod-top"><h3>Новые измерения</h3><span class="pill">Приключения</span></div><p>Добавь в игру необычные места для исследования.</p><a class="mod-link" href="#contact">Подробнее →</a></div></article>
+<article class="card mod"><div class="mod-art">🐉</div><div class="mod-content"><div class="mod-top"><h3>Мир существ</h3><span class="pill">Мобы</span></div><p>Встречай новых существ и открывай неожиданные возможности.</p><a class="mod-link" href="#contact">Подробнее →</a></div></article>
+<article class="card mod"><div class="mod-art">🛠️</div><div class="mod-content"><div class="mod-top"><h3>Технологии</h3><span class="pill">Механизмы</span></div><p>Автоматизируй процессы и строй сложные системы.</p><a class="mod-link" href="#contact">Подробнее →</a></div></article>
+</div></div></section>
+
+<section class="section" id="plans" style="padding-top:25px">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Выбери свой уровень</div>
+      <h2>Подписки Sultan Visuals</h2>
+      <p>Выбери подходящий тариф. Скидка показана относительно зачёркнутой обычной цены.</p>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <span class="discount">СКИДКА 61%</span>
+        <h3>Silver</h3>
+        <p class="plan-desc">Доступ на неделю</p>
+        <div class="old-price">100 ₽</div>
+        <div class="new-price">39 ₽ <span class="period">/ неделя</span></div>
+        <p class="plan-note">Выгодный вариант, чтобы попробовать подписку.</p>
+        <span class="plan-action">Скоро доступно</span>
+      </article>
+      <article class="plan featured">
+        <span class="discount">СКИДКА 76%</span>
+        <h3>Gold</h3>
+        <p class="plan-desc">Доступ на месяц</p>
+        <div class="old-price">500 ₽</div>
+        <div class="new-price">119 ₽ <span class="period">/ месяц</span></div>
+        <p class="plan-note">Больше времени для изучения модов и сборок.</p>
+        <span class="plan-action">Скоро доступно</span>
+      </article>
+      <article class="plan">
+        <span class="discount">СКИДКА 80%</span>
+        <h3>Platinum</h3>
+        <p class="plan-desc">Доступ на год</p>
+        <div class="old-price">5 000 ₽</div>
+        <div class="new-price">999 ₽ <span class="period">/ год</span></div>
+        <p class="plan-note">Годовой вариант по самой выгодной цене.</p>
+        <span class="plan-action">Скоро доступно</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about"><div class="wrap"><div class="banner"><div><h2>Твой следующий мир начинается здесь</h2><p>Выбирай моды, экспериментируй и создавай Minecraft таким, каким хочешь его видеть.</p></div><a class="primary" href="#mods">Найти контент&nbsp; →</a></div></div></section>
+<section class="section" id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Есть вопросы?</div><h2>Часто спрашивают</h2></div><div class="faq">
+<details><summary>Для каких версий Minecraft подойдут моды?</summary><p>Это зависит от конкретного мода. На странице каждого мода можно будет указать поддерживаемые версии и загрузчик.</p></details>
+<details><summary>Как установить мод?</summary><p>У каждого мода будет отдельная инструкция по установке. Всегда проверяй совместимость версии игры и загрузчика.</p></details>
+<details><summary>Можно ли предложить свой мод?</summary><p>Да! В следующей версии сайта можно добавить форму отправки модов от сообщества.</p></details>
+</div></div></section>
+</main>
+<footer id="contact"><div class="wrap foot"><span>© 2026 SULTAN VISUALS · Неофициальный фан-сайт Minecraft</span><span>Сделано для любителей кубического мира ✦</span></div></footer>
+</body></html>
